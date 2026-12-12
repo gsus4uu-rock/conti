@@ -1,0 +1,25 @@
+{
+  "id": "/conti/",
+  "name": "맛있는교회 찬양 콘티",
+  "short_name": "맛교콘티",
+  "lang": "ko",
+  "start_url": "/conti/#/home",
+  "scope": "/conti/",
+  "display": "standalone",
+  "background_color": "#f4eee9",
+  "theme_color": "#f4eee9",
+  "icons": [
+    {
+      "src": "./app-icon-192.png?v=5",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-icon-512.png?v=5",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
