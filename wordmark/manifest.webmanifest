@@ -6,8 +6,8 @@
   "start_url": "/conti/#/home",
   "scope": "/conti/",
   "display": "standalone",
-  "background_color": "#f4eee9",
-  "theme_color": "#f4eee9",
+  "background_color": "#182840",
+  "theme_color": "#182840",
   "icons": [
     {
       "src": "./app-icon-192.png?v=7",
